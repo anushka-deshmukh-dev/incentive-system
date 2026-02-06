@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: incentive-system
+  datasource:
+    url: jdbc:postgresql://localhost:5432/incentives
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
